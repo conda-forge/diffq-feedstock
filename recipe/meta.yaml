@@ -1,5 +1,5 @@
 {% set name = "diffq" %}
-{% set version = "0.2.2" %}
+{% set version = "0.2.4" %}
 
 package:
   name: {{ name|lower }}
@@ -7,12 +7,12 @@ package:
 
 source:
   url: https://github.com/facebookresearch/diffq/archive/refs/tags/v{{ version }}.tar.gz
-  sha256: 7bc2b1a5d4f1e395286ad496fc4dd5b9e8d08fa43ee9a58d397f94e05553dab8
+  sha256: bf93786e7af523d0a72bad4a111831095e1908a2ddf1f829fb371cd86b644ede
 
 build:
   skip: true  # [py<37]
   script: {{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
-  number: 1
+  number: 0
 
 requirements:
   build:
